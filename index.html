@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a1a2e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>C4 Online Church</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    
+    <!-- React & ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    
+    <!-- ===== MAIN STYLESHEET ===== -->
+    <link rel="stylesheet" href="styles/style.css" />
+    <!-- Add to styles section -->
+<link rel="stylesheet" href="styles/pages/chat.css" />
+    <!-- Ensure modals work properly -->
+    <style>
+        /* Modal Override */
+        .modal-overlay {
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            bottom: 0 !important;
+            z-index: 9999 !important;
+            display: none !important;
+            align-items: center !important;
+            justify-content: center !important;
+            background: rgba(0, 0, 0, 0.6) !important;
+            backdrop-filter: blur(4px) !important;
+            -webkit-backdrop-filter: blur(4px) !important;
+            padding: 20px !important;
+        }
+        
+        .modal-overlay.open {
+            display: flex !important;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- ============================================================ -->
+    <!-- ===== DATA FILES ===== -->
+    <!-- ============================================================ -->
+    
+    <!-- Bible Book Metadata -->
+    <script src="scripts/bible-data.js"></script>
+    
+    <!-- KJV Bible - Full Text -->
+    <script src="data/bibles/kjv.js"></script>
+    
+    <!-- Study Topics Data -->
+    <script src="scripts/study-data.js"></script>
+    
+    <!-- ============================================================ -->
+    <!-- ===== USER SERVICE ===== -->
+    <!-- ============================================================ -->
+    
+    <script src="scripts/UserService.js"></script>
+    
+    <!-- ============================================================ -->
+    <!-- ===== COMPONENTS ===== -->
+    <!-- ============================================================ -->
+    
+    <script src="scripts/components/Nav.js"></script>
+    <script src="scripts/components/AuthModal.js"></script>
+    <script src="scripts/components/DrawerMenu.js"></script>
+    
+    <!-- ============================================================ -->
+    <!-- ===== CONTEXT ===== -->
+    <!-- ============================================================ -->
+    
+    <script src="scripts/DataContext.js"></script>
+    
+    <!-- ============================================================ -->
+    <!-- ===== PAGES ===== -->
+    <!-- ============================================================ -->
+    
+    <script src="pages/HomePage.js"></script>
+    <script src="pages/ChatPage.js"></script>
+    <script src="pages/BiblePage.js"></script>
+    <script src="pages/UpdatesPage.js"></script>
+    <script src="pages/WatchPage.js"></script>
+    <script src="pages/StudyPage.js"></script>
+    <script src="pages/PrayerPage.js"></script>
+    <script src="pages/NotesPage.js"></script>
+    <script src="pages/RemindersPage.js"></script>
+    <script src="pages/AffirmationsPage.js"></script>
+    <script src="pages/GamesPage.js"></script>
+    <script src="pages/AboutPage.js"></script>
+    <script src="pages/BranchesPage.js"></script>
+    <script src="pages/ContactPage.js"></script>
+    <script src="pages/GivePage.js"></script>
+    <script src="pages/SettingsPage.js"></script>
+    <script src="pages/ProfilePage.js"></script>
+    
+    <!-- ============================================================ -->
+    <!-- ===== MAIN APPLICATION ===== -->
+    <!-- ============================================================ -->
+    
+    <script src="scripts/app.js"></script>
+</body>
+</html>
